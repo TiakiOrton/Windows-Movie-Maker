@@ -1,5 +1,4 @@
 # Windows Movie Maker
 Pulled from an old HP Compaq Presario that had a 32-bit version of Windows 7 or Vista.
 
-All credits go to Microsoft.
-The original license: FREEWARE
+All credits go to Microsoft and the original license is FREEWARE. I (Tiaki Orton) have no connection with Microsoft or this software.
